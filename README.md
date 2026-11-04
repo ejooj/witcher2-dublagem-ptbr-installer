@@ -1,8 +1,6 @@
 # The Witcher 2 – Brazilian Portuguese dub (installer source)
 
-[![Downloads](https://img.shields.io/github/downloads/ejooj/witcher2-dublagem-ptbr-installer/total?label=downloads)](https://github.com/ejooj/witcher2-dublagem-ptbr-installer/releases)
-[![Windows](https://img.shields.io/github/downloads/ejooj/witcher2-dublagem-ptbr-installer/v1.5.6/Witcher2_Dublagem_PTBR_v1.5.6_Windows.zip?label=Windows)](https://github.com/ejooj/witcher2-dublagem-ptbr-installer/releases/download/v1.5.6/Witcher2_Dublagem_PTBR_v1.5.6_Windows.zip)
-[![Linux / Steam Deck](https://img.shields.io/github/downloads/ejooj/witcher2-dublagem-ptbr-installer/v1.5.6/Witcher2_Dublagem_PTBR_v1.5.6_Linux-SteamDeck.zip?label=Linux%20%2F%20Steam%20Deck)](https://github.com/ejooj/witcher2-dublagem-ptbr-installer/releases/download/v1.5.6/Witcher2_Dublagem_PTBR_v1.5.6_Linux-SteamDeck.zip)
+[![Downloads, all versions](https://img.shields.io/github/downloads/ejooj/witcher2-dublagem-ptbr-installer/total?label=downloads%20(all%20versions))](https://github.com/ejooj/witcher2-dublagem-ptbr-installer/releases)
 
 **Download:** [latest release](https://github.com/ejooj/witcher2-dublagem-ptbr-installer/releases/latest)
 
